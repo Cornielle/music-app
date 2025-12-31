@@ -1,0 +1,6 @@
+chromadb>=0.4.22
+overrides
+tenacity
+posthog
+pydantic-settings
+
